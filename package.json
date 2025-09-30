@@ -1,0 +1,28 @@
+{
+  "name": "campus-placement-platform",
+  "version": "1.0.0",
+  "description": "A comprehensive platform for campus placements and internships",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "dev": "concurrently \"npm run backend:dev\" \"npm run frontend:dev\"",
+    "backend:dev": "cd backend && npm run dev",
+    "frontend:dev": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "test": "cd frontend && npm test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "campus",
+    "placement",
+    "internship",
+    "education",
+    "react",
+    "nodejs",
+    "supabase"
+  ],
+  "author": "Campus Placement Team",
+  "license": "MIT"
+}
